@@ -1,2 +1,2 @@
 # Riddle-Socket-programming
-Interactive riddle quiz implemented using Python’s socket library. Demonstrates basic TCP networking, message encoding/decoding, and client-server communication.
+Interactive riddle quiz with Python sockets. Features user authentication, randomized riddles, real-time answer checking, and score tracking over a TCP connection.
